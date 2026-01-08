@@ -1,0 +1,4 @@
+1) AI code uses stack objects :no manual new / delete.
+2)In AI code Automatic CRIT activation->Simplified and clearly placed in one line.
+3) In AI code printDTCInfo() cleanly prints with readable labels.
+4)5 DTCs limit clearly visible.

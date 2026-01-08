@@ -1,0 +1,1 @@
+Replaced manual visitor struct with inline lambda (lighter & cleaner).

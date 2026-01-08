@@ -1,0 +1,4 @@
+1) AI code has very good comment which describe memory allocation and deallocation very well.
+2) To call 4 methods for each dynamically allocated object it directly use for loop.
+   where in my code I  call functions for each object separately without using loop.
+3)AI code used the for loop to access each object and deallocate the memory.

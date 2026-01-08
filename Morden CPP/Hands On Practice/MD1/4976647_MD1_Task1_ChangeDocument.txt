@@ -1,0 +1,3 @@
+logic of code is simple.
+AI code is same as per my code logically.
+AI code has added virtual destructor in base class and made it default.

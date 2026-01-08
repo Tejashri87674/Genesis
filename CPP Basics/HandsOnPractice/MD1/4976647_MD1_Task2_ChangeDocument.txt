@@ -1,0 +1,6 @@
+1)AI code replaced std::time_t lastOccurrenceTime=0 local variable with the class member initialization.
+2)AI code added ctime()
+  purpose of ctime() is for readable timestamp
+
+3)simplified the logic of toggleMIL()
+void DTC::toggleMIL() { milOn = !milOn; }

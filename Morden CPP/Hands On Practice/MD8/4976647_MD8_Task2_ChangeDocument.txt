@@ -1,0 +1,2 @@
+used std::iota to initialized pixel efficintly
+used std::min/std::max to keep values valid.

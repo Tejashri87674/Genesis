@@ -1,0 +1,2 @@
+logically the code is same as my code.
+AI code added explicit keyword in front of constructor to prevent unintended implicit conversion.

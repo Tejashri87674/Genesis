@@ -1,0 +1,2 @@
+AI code used std::array instead of raw pointer arrays.
+all other code logic is same.

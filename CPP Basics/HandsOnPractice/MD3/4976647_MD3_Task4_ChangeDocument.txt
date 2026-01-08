@@ -1,0 +1,7 @@
+1) In AI code used Encapsulation which kept all DTC data private with accessors.
+
+2)In AI code done Safety Checks which prevents invalid pointers or overflow in array.
+
+3) AI code has Scalability-> Clear separation for future extensions like trend analysis.
+
+4) AI code gives Output clarity-> Clean console output format for diagnostics.

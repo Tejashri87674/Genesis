@@ -1,0 +1,144 @@
+#include "4976647_MD1_Task2_DTC.h"
+#include<string>
+#include<iostream>
+using namespace std;
+
+DTC::DTC(){
+    this->code="";
+    this->description="";
+    this->active=false;
+    this->occurrenceCount=0;
+    std::time_t lastOccurrenceTime=0;
+    severityLevel=INFO;
+    this->confirmed=false;
+    this->pending=false;
+    this->milOn=false;
+    this->system="";
+    this->origin="";
+
+}
+DTC::DTC(std::string code_,std::string description_,bool active_,int occurCount_,time_t lastOccurenceTime_,SeverityLevel severityLevel_,bool confirmed_,bool pending_,bool milOn_,string system_,string origin_){
+    this->code=code_;
+    this->description=description_;
+    this->active=active_;
+    this->occurrenceCount=occurCount_;
+    this->lastOccurrenceTime=lastOccurenceTime_;
+    this->severityLevel=severityLevel_;
+    this->confirmed=confirmed_;
+    this->pending=pending_;
+    this->milOn=milOn_;
+    this->system=system_;
+    this->origin=origin_;
+    
+}
+DTC::DTC(const DTC &other){
+    code = other.code;
+    description = other.description;
+    active = other.active;
+    occurrenceCount = other.occurrenceCount;
+    lastOccurrenceTime = other.lastOccurrenceTime;
+    severityLevel = other.severityLevel;
+    confirmed = other.confirmed;
+    pending = other.pending;
+    milOn = other.milOn;
+    system = other.system;
+    origin = other.origin;
+}
+std::string DTC:: getCode()const{
+    return code;
+};
+void DTC::setCode(std::string cd){
+    code=cd;
+};
+std::string DTC:: getDescription()const{
+    return description;
+};
+void DTC::setDescription(std::string desc){
+    description=desc;
+};
+bool DTC:: getActive()const{
+    return active;
+};
+void DTC::setActive(bool active){
+    active=active;
+};
+int DTC:: getOccurrenceCount()const{
+    return occurrenceCount;
+};
+void DTC::setOccurrenceCount(int Occurcount) {
+    occurrenceCount=Occurcount;
+};
+time_t DTC:: getLastOccurrenceTime()const{
+    return lastOccurrenceTime;
+};
+void DTC::setLastOccurrenceTime(time_t LastOccurrTime){
+    lastOccurrenceTime=LastOccurrTime;
+};
+SeverityLevel DTC::getSeverityLevel() const{return severityLevel;}
+void DTC::setSeverityLevel(SeverityLevel s){
+    severityLevel=s;
+}
+bool DTC::getConfirmed()const{
+    return confirmed;
+};
+void DTC::setConfirmed(bool confirm){
+    confirmed=confirm;
+};
+bool DTC::getPending()const{
+    return pending;
+};
+void DTC::setPending(bool pending){
+    pending=pending;
+};
+bool DTC:: getMilon() const{
+    return milOn;
+};
+void DTC::setMilon(bool milon){
+    milOn=milon;
+};
+std::string DTC:: getSystem()const{
+    return system;
+};
+void DTC:: setSystem(std::string sys){
+    system=sys;
+};
+std::string DTC:: getOrigin()const{
+    return origin;
+};
+void DTC:: setOrigin(std::string origin){
+    origin=origin;
+};
+
+void DTC::activate(){
+  active=true;
+};
+void DTC::deactivate(){
+    active=false;
+};
+void DTC:: incrementOccurrence(){
+    occurrenceCount+=1;
+};
+void DTC:: printDTCInfo(){
+    cout<<"code: "<<code<<endl;
+    cout<<"description: "<<description<<endl;
+    cout<<"active: "<<active<<endl;
+    cout<<"occurrenceCount: "<<occurrenceCount<<endl;
+    cout<<"lastOccurrenceTime: "<<lastOccurrenceTime<<endl;
+    cout<<"confirmed: "<<confirmed<<endl;
+    cout<<"pending: "<<pending<<endl;
+    cout<<"minOn: "<<milOn<<endl;
+    cout<<"system: "<<system<<endl;
+    cout<<"origin: "<<origin<<endl;
+};
+void DTC::toggleMIL(){
+if(milOn){
+    milOn=false;
+}
+else{
+    milOn=true;
+}
+};
+void DTC:: markConfirmed(){
+    confirmed=true;
+    pending=false;
+}

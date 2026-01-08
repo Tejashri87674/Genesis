@@ -1,0 +1,2 @@
+AI code combined lambda + std::function into one assignment step.
+In AI code reserve() is used with std::vector to improve performance by reducing memory reallocations.

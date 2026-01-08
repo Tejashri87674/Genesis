@@ -1,0 +1,4 @@
+-As the code has simple logic AI gives code with same logic
+-AI has improved readability of code.
+-addedd proper comments and reduced redundancy.
+-proper output format

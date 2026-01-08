@@ -1,0 +1,2 @@
+AI code has added virtual ~SafetyFeature() = default;
+all other logic is same.

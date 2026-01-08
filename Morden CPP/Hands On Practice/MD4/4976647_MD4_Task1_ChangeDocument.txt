@@ -1,0 +1,2 @@
+AI code has used #pragma once -> it is modern cpp syntax for including header guards
+AI code has used noexcept keyword to show no exception properly.

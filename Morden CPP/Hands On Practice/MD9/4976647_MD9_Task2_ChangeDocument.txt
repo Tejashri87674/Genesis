@@ -1,0 +1,2 @@
+1) AI code used Pass-by-move semantics which avoids unnecessary copies of Event objects.
+2) AI code used std::scoped_lock for modern, safe for multiple mutexes.

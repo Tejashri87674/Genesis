@@ -1,0 +1,2 @@
+AI Code included <cstdint> to use std::uint64_t.
+All other code logic is same as mine.

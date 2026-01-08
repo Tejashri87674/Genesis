@@ -1,0 +1,2 @@
+1)For default Constructor Used member initializer list
+2)Const correctness-> Marked print and isOverheated as const

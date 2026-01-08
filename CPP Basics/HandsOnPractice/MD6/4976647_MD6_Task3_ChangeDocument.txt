@@ -1,0 +1,2 @@
+no change in logic
+AI code is more structured, proper use of comments.

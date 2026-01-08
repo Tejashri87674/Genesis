@@ -1,0 +1,2 @@
+AI code has keep same logic. 
+AI has created more clean code, added proper comments.

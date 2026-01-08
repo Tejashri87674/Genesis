@@ -1,0 +1,10 @@
+
+1)for constructor AI used Safe initialization via constructor initializer lists.
+FleetVehicle::FleetVehicle()
+    : vehicleID(0), fuelLevel(50.0f), distanceTravelled(0.0),
+      status('A'), available(true), driverName("Unassigned") {}
+
+2) for display method added const keyword and for setter removed const keyword
+3)AI has added informative output messages in switch case
+4)in switch statement uses for each to display method  
+for (const auto& v : fleet) v.displayInfo();

@@ -1,0 +1,2 @@
+As the code has simple generic solution AI code kept logic same.
+AI code has improved readabilty of code by using comments and proper cout statements.

@@ -1,0 +1,59 @@
+#ifndef DTC_H
+#define DTC_H
+#include<string>
+#include<ctime>
+
+enum SeverityLevel{
+        INFO=0,
+        WARN=1,
+        CRIT=2
+    };
+class DTC{
+    private:
+    std::string code;
+    std::string description;
+    bool active;
+    int occurrenceCount;
+    std::time_t lastOccurrenceTime;
+    SeverityLevel severityLevel;
+    bool confirmed;
+    bool pending;
+    bool milOn;
+    std::string system;
+    std::string origin;
+public:
+DTC();
+DTC(std::string code_,std::string description_,bool active_,int occurCount_,time_t lastOccurenceTime_,SeverityLevel severityLevel_,bool confirmed_,bool pending_,bool milOn_,std::string system_,std::string origin_ );
+DTC(const DTC &ohter);
+std::string getCode()const;
+void setCode(std::string cd);
+std::string getDescription()const;
+void setDescription(std::string desc);
+bool getActive()const;
+void setActive(bool active);
+int getOccurrenceCount()const;
+void setOccurrenceCount(int Occurcount) ;
+std::time_t getLastOccurrenceTime()const;
+void setLastOccurrenceTime(std::time_t LastOccurrTime);
+SeverityLevel getSeverityLevel() const;
+void setSeverityLevel(SeverityLevel s);
+bool getConfirmed()const;
+void setConfirmed(bool confirm);
+bool getPending()const;
+void setPending(bool pending);
+bool getMilon() const;
+void setMilon(bool milon);
+std::string getSystem()const;
+void setSystem(std::string sys);
+std::string getOrigin()const;
+void setOrigin(std::string origin);
+
+void activate();
+void deactivate();  
+void incrementOccurrence();
+void printDTCInfo();
+void toggleMIL();
+void markConfirmed();
+};
+
+#endif

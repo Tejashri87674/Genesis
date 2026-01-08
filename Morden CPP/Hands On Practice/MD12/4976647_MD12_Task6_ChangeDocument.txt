@@ -1,0 +1,4 @@
+AI code used inline functions.
+AI code Removed std::function in recalculateGrades()
+std::function is slower because it performs type-erasure + heap allocation.
+instead it used template -> template <typename Rule>

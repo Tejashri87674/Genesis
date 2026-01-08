@@ -1,0 +1,4 @@
+1)AI code used conditional operator for severity validation
+2)AI code simplified constructors using initializaion list
+3)AI code applied const correctness to methods and arguments
+4)AI code Output messages made clearer and consistent.

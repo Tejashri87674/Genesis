@@ -1,0 +1,6 @@
+1)AI has used for loop to creare DTC object.
+  In my code manually DTC object created by using new keyword repetedly.
+2)AI has define array for each attribute like code[],
+whereas in my code each attribute is individualy pass to each object.
+3)AI code used for loop to call methods for objects.
+In my code for each object each method called separately.

@@ -1,0 +1,3 @@
+1)AI Code used member initializer lists cleanly
+2)AI code used validation for occurrence count & severity
+3) AI code Cleaned up increment/decrement placement static counter

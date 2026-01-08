@@ -1,0 +1,6 @@
+1) In AI code Default constructor  delegates to parameterized constructor with default values.
+2)In AI code Copy constructor delegates to parameterized constructor instead of manually copying each field.
+3)AI code added two overloads for setting severity
+4)Global helper iterates safely
+5)Added markActive(bool state = true) as a convenience wrapper for active.
+6)Demonstrated both default (markActive()) and explicit (markActive(false)) calls.
